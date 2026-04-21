@@ -1,0 +1,10 @@
+jQuery(document).ready(function($) {
+    // Toggle de opciones del builder
+    $('input[name="mec[settings][single_single_style]"]').on('change', function() {
+        if ($(this).val() === 'builder') {
+            $('#qph_esb_single_builder_wrap, #qph_esb_modal_builder_wrap, #qph_esb_preview_event_wrap, #qph_esb_help_wrap').slideDown();
+        } else {
+            $('#qph_esb_single_builder_wrap, #qph_esb_modal_builder_wrap, #qph_esb_preview_event_wrap, #qph_esb_help_wrap').slideUp();
+        }
+    });
+});
